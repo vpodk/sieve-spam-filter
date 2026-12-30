@@ -87,6 +87,7 @@ if address :domain :is ["From", "X-Original-Sender"]
 "tryvolentemedia.co",
 "two.highgate.pro",
 "usnowsyndicate.co",
+"ussyndicateusa.co",
 "vcscalifornia.com",
 "whitlockworks.co",
 "ytseoer.com"]
