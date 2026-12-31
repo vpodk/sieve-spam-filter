@@ -1,0 +1,40 @@
+name: Domain request
+description: Ask to add or remove a domain in spam.sieve
+title: "Domain request: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill the boxes below. No technical skill needed.
+        Remove PII (personal identifiable information) from text and screenshots.
+  - type: dropdown
+    id: action
+    attributes:
+      label: What do you want to do?
+      options:
+        - Add domain to block list
+        - Remove domain from block list
+    validations:
+      required: true
+  - type: input
+    id: domain
+    attributes:
+      label: Domain
+      description: The part after @ in the sender address, like example.com
+      placeholder: example.com
+    validations:
+      required: true
+  - type: input
+    id: reason
+    attributes:
+      label: Why?
+      description: Short reason, like unwanted mail or no subscription.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Mail text or screenshot (optional)
+      description: Paste the mail text, or drag a screenshot here. Remove PII first.
+    validations:
+      required: false

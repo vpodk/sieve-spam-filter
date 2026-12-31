@@ -24,7 +24,14 @@ This test works when the sender has a display name, for example
 
 ## Add or remove a domain
 
-Edit `spam.sieve` directly:
+You have two ways:
+
+- Open a new [issue](https://github.com/vpodk/sieve-spam-filter/issues/new/choose)
+  and fill the form. No coding needed.
+- Open a pull request. Edit `spam.sieve` and keep the list sorted.
+  See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+To edit `spam.sieve` directly:
 
 1. Add or remove one line in the list, for example `"example.com"`.
    Use the domain only. Do not add `@` or `*.`. Keep the quotes and the
@@ -44,8 +51,9 @@ to find.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). To add a spam domain, edit `spam.sieve`, keep the
-list sorted, and open a pull request.
+To add or remove a domain, open a
+[new issue](https://github.com/vpodk/sieve-spam-filter/issues/new/choose)
+or a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
