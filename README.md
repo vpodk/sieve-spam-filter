@@ -11,10 +11,16 @@ A custom [Sieve filter](https://proton.me/support/sieve-advanced-custom-filters)
 
 ## Use the filter
 
+1. Open [spam.sieve](spam.sieve) and copy all of it:
+
+<img width="956" height="281" alt="GitHub page for spam.sieve with the Copy raw file button" src="https://github.com/user-attachments/assets/1a2fac35-dedb-477d-8279-0de23f9c7c6b">
+
+<p> </p>
+
+2. In Proton Mail, open [Settings > Filters](https://account.proton.me/u/0/mail/filters):
+
 <img width="956" height="279" alt="Proton Mail Filters page with Add sieve filter and Edit Sieve buttons" src="https://github.com/user-attachments/assets/a1c9eb28-ade4-4a41-9d3d-3dd6d49f06f7">
 
-1. Open [spam.sieve](spam.sieve) and copy all of it.
-2. In Proton Mail, open [Settings > Filters](https://account.proton.me/u/0/mail/filters).
 3. To add a new filter, click `Add sieve filter`. To update an existing filter, click `Edit Sieve`.
 4. Paste the code into the box and save. For an existing filter, replace all the code.
 
