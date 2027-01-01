@@ -11,7 +11,7 @@ A custom [Sieve filter](https://proton.me/support/sieve-advanced-custom-filters)
 
 ## Use the filter
 
-<img width="956" height="356" alt="Proton Mail Filters page with Add sieve filter and Edit Sieve buttons" src="https://github.com/user-attachments/assets/aa3d6653-8fa3-4c0c-81b3-2874bf60689a">
+<img width="956" height="279" alt="Proton Mail Filters page with Add sieve filter and Edit Sieve buttons" src="https://github.com/user-attachments/assets/a1c9eb28-ade4-4a41-9d3d-3dd6d49f06f7">
 
 1. Open [spam.sieve](spam.sieve) and copy all of it.
 2. In Proton Mail, open [Settings > Filters](https://account.proton.me/u/0/mail/filters).
