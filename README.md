@@ -37,18 +37,17 @@ You have two ways:
 
 - Open a new [issue](https://github.com/vpodk/sieve-spam-filter/issues/new/choose)
   and fill the form. No coding needed.
-- Open a pull request. Edit `spam.sieve` and keep the list sorted.
+- Open a pull request. Edit `spam.sieve` and keep the list sorted in its letter groups.
   See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 To edit `spam.sieve` directly:
 
-1. Add or remove one line in the list, for example `"example.com"`.
+1. Add or remove one line in the correct letter group, for example `"example.com"`.
    Use the domain only. Do not add `@` or `*.`. Keep the quotes and the
    comma between items.
 2. Paste the new code into your filter.
 
-Do not add the same domain twice. The list is sorted. New domains are easy
-to find.
+Do not add the same domain twice. The list is sorted in letter groups. New domains are easy to find.
 
 ## Notes
 

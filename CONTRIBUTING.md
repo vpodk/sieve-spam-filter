@@ -7,7 +7,7 @@ Thanks for your help. This repo is a simple block list in one Sieve file.
 1. Fork the repo.
 2. Edit `spam.sieve`. Add one line, for example `"example.com",`.
    - Use the domain only. Do not add `@`, `*.` or `*@`.
-   - Put the line in the sorted position. The list is sorted A to Z.
+   - Put the line in the sorted position in the correct letter group. If the group is missing, add it, for example `# Q`. The list is sorted A to Z.
    - Keep the quotes and the comma.
    - Do not add a domain that is already in the list.
 3. Paste the whole file into your mail settings.
