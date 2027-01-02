@@ -68,6 +68,7 @@ if address :domain :is ["From", "X-Original-Sender"]
 "mediabrains.com",
 "mediabuyingnow.site",
 "merrimanlodge.com",
+"nashcrest.com",
 "nerasventurepr.biz",
 "newellfields.com",
 "nowtryterm.co",
@@ -90,11 +91,13 @@ if address :domain :is ["From", "X-Original-Sender"]
 "thepartnerpro.co",
 "trybridgelab.co",
 "trypulsewise.com",
+"trysecuredgo.co",
 "tryvolentemedia.co",
 "two.highgate.pro",
 "usnowsyndicate.co",
 "ussyndicateusa.co",
 "vcscalifornia.com",
+"wealthlegacyadvisory.com",
 "whitlockworks.co",
 "ytseoer.com"]
 {
